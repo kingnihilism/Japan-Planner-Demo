@@ -16,10 +16,4 @@ Then open http://127.0.0.1:8080. Try Today in Japan, change a lodging estimate i
 
 - Demo browser storage has its own keys, including its theme and Travel Ops. Do not replace your personal planner with these files.
 - Import only backups exported by this demo. The demo uses a separate backup version and marker and rejects personal planner backups. Never commit or publish an exported backup containing your own entries.
-- To publish, use a clean destination with no personal planner history. This download does not update or remove any previously published files, pages, commits, or cached copies.
-
-## Publish on GitHub Pages
-
-In this repository, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, and save. After deployment finishes, the demo URL is https://kingnihilism.github.io/Japan-Planner-Demo/.
-
-This repository contains fictional sample data only. Never upload your personal planner exports here. Making a source repository private is separate from controlling an already published website; review the original planner's Pages settings before using it for private information.
+- To publish, use a clean destination with no personal planner history. This download does not update or remove any previously published files, pages, commits, or cached 
